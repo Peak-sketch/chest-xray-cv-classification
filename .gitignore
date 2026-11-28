@@ -1,0 +1,14 @@
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+
+
+data/raw/
+data/processed/*.jpg
+data/processed/*.jpeg
+data/processed/*.png
+models/*.pt
+models/*.pth
+models/*.onnx
